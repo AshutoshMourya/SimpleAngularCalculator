@@ -1,6 +1,6 @@
 
 export default {
-  basePath: 'https://AshutoshMourya.github.io/calculator-app',
+  basePath: '/calculator',
   supportedLocales: {
   "en-US": ""
 },
